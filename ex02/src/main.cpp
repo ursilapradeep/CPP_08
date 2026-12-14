@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: us <us@student.42.fr>                      +#+  +:+       +#+        */
+/*   By: uvadakku <uvadakku@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 10:39:03 by us                #+#    #+#             */
-/*   Updated: 2026/12/09 11:08:17 by us               ###   ########.fr       */
+/*   Updated: 2026/12/10 13:09:34 by uvadakku         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include ""
+#include "MutantStack.hpp"
 
 int main()
 {
@@ -18,11 +18,14 @@ int main()
     mstack.push(5);
     mstack.push(17);
     
+    std::cout<< "top value in stack before popping:" << std::endl;
     std::cout << mstack.top() << std::endl;
     
     mstack.pop();
+    std::cout<< "Size of stack after popping:" << std::endl;
     std::cout << mstack.size() << std::endl;
     
+    std::cout<< "Printing remaining values:" << std::endl;
     mstack.push(3);
     mstack.push(5);
     mstack.push(737);
@@ -40,6 +43,7 @@ int main()
         ++it;
     }
     
+    std::cout<< "Reverse Stack:" << std::endl;
     MutantStack<int>::reverse_iterator rit = mstack.rbegin();
     MutantStack<int>::reverse_iterator rite = mstack.rend();
 
