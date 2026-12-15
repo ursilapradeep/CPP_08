@@ -6,7 +6,7 @@
 /*   By: uvadakku <uvadakku@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 10:39:03 by us                #+#    #+#             */
-/*   Updated: 2026/12/10 13:09:34 by uvadakku         ###   ########.fr       */
+/*   Updated: 2026/12/14 18:08:47 by uvadakku         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ int main()
     std::cout<< "Reverse Stack:" << std::endl;
     MutantStack<int>::reverse_iterator rit = mstack.rbegin();
     MutantStack<int>::reverse_iterator rite = mstack.rend();
-
+    
     ++rit;
     --rit;
     
@@ -58,4 +58,5 @@ int main()
     std::stack<int> s(mstack);
     
     return 0;
-}   
+}
+
